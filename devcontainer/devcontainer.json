@@ -1,0 +1,51 @@
+{
+  "name": "View planning devcontainer",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "..",
+    "args": {
+      "USERNAME": "${localEnv:USER}"
+    }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {},
+    "ghcr.io/devcontainers-community/features/llvm:3": {},
+    "ghcr.io/devcontainers-extra/features/zsh-plugins:0": {}
+  },
+  "runArgs": [
+    "--name", "View_planning_devcontainer",
+    "--cap-add=NET_ADMIN",
+    "--privileged",
+    "--gpus=all",
+    "--network=host",
+    "--mount", "type=bind,source=${localEnv:HOME}/datasets,target=/datasets",
+    "--mount", "type=bind,source=/home/emmanouil/PX4-Autopilot,target=/home/emmanouil/PX4-Autopilot",
+    "-v", "/dev:/dev",
+    "--device-cgroup-rule", "c 81:* rmw",
+    "--device-cgroup-rule", "c 189:* rmw",
+    "-v", "/tmp/.X11-unix:/tmp/.X11-unix",
+    "-e", "NVIDIA_VISIBLE_DEVICES=all",
+    "-e", "NVIDIA_DRIVER_CAPABILITIES=all",
+    "-e", "__GLX_VENDOR_LIBRARY_NAME=nvidia",
+    "--group-add", "video",
+    "--group-add", "render",
+    "--group-add", "44",
+    "--group-add", "46",
+    "-e", "DISPLAY"
+  ],
+  "remoteEnv": {
+    "DISPLAY": "${localEnv:DISPLAY}",
+    "QT_X11_NO_MITSHM": "1",
+    "QT_QPA_PLATFORM": "xcb"
+  },
+  "containerUser": "${localEnv:USER}",
+  "postCreateCommand": "sudo cp /root/.zshrc \"$HOME\" 2>/dev/null || true && sudo cp -r /root/.oh-my-zsh \"$HOME\" 2>/dev/null || true && sudo chown -R $(id -u):$(id -g) \"$HOME/.zshrc\" \"$HOME/.oh-my-zsh\" 2>/dev/null || true",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "llvm-vs-code-extensions.vscode-clangd",
+        "mutantdino.resourcemonitor"
+      ]
+    }
+  }
+}

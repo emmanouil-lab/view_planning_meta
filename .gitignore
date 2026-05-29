@@ -1,0 +1,14 @@
+build/
+devel/
+install/
+logs/
+.catkin_tools/
+.vscode/
+.idea/
+*.pyc
+__pycache__/
+*.bag
+*.log
+*~
+.DS_Store
+node_modules/

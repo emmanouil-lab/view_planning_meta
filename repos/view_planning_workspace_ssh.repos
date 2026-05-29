@@ -1,0 +1,105 @@
+repositories:
+  Dataset-of-Gazebo-Worlds-Models-and-Maps:
+    type: git
+    url: git@github.com:emmanouil-lab/Dataset-of-Gazebo-Worlds-Models-and-Maps.git
+    version: handoff/view-planning-workspace
+  aws-robomaker-hospital-world:
+    type: git
+    url: git@github.com:emmanouil-lab/aws-robomaker-hospital-world.git
+    version: handoff/view-planning-workspace
+  catkin_grpc:
+    type: git
+    url: git@github.com:emmanouil-lab/catkin_grpc.git
+    version: handoff/view-planning-workspace
+  catkin_simple:
+    type: git
+    url: git@github.com:emmanouil-lab/catkin_simple.git
+    version: handoff/view-planning-workspace
+  drone_control:
+    type: git
+    url: git@github.com:emmanouil-lab/drone_control.git
+    version: handoff/view-planning-workspace
+  eigen_catkin:
+    type: git
+    url: git@github.com:emmanouil-lab/eigen_catkin.git
+    version: handoff/view-planning-workspace
+  eigen_checks:
+    type: git
+    url: git@github.com:emmanouil-lab/eigen_checks.git
+    version: handoff/view-planning-workspace
+  gflags_catkin:
+    type: git
+    url: git@github.com:emmanouil-lab/gflags_catkin.git
+    version: handoff/view-planning-workspace
+  glog_catkin:
+    type: git
+    url: git@github.com:emmanouil-lab/glog_catkin.git
+    version: handoff/view-planning-workspace
+  hospital_dynamic_benchmark_pkg:
+    type: git
+    url: git@github.com:emmanouil-lab/hospital_dynamic_benchmark_pkg.git
+    version: handoff/view-planning-workspace
+  iglov:
+    type: git
+    url: git@github.com:emmanouil-lab/IGLOV.git
+    version: handoff/view-planning-workspace
+  mav_comm:
+    type: git
+    url: git@github.com:emmanouil-lab/mav_comm.git
+    version: handoff/view-planning-workspace
+  mav_trajectory_generation:
+    type: git
+    url: git@github.com:emmanouil-lab/mav_trajectory_generation.git
+    version: handoff/view-planning-workspace
+  minkindr:
+    type: git
+    url: git@github.com:emmanouil-lab/minkindr.git
+    version: handoff/view-planning-workspace
+  minkindr_ros:
+    type: git
+    url: git@github.com:emmanouil-lab/minkindr_ros.git
+    version: handoff/view-planning-workspace
+  mrs_gazebo_common_resources:
+    type: git
+    url: git@github.com:emmanouil-lab/mrs_gazebo_common_resources.git
+    version: handoff/view-planning-workspace
+  mrs_msgs:
+    type: git
+    url: git@github.com:emmanouil-lab/mrs_msgs.git
+    version: handoff/view-planning-workspace
+  mrs_uav_gazebo_simulation:
+    type: git
+    url: git@github.com:emmanouil-lab/mrs_uav_gazebo_simulator.git
+    version: handoff/view-planning-workspace
+  nlopt:
+    type: git
+    url: git@github.com:emmanouil-lab/nlopt.git
+    version: handoff/view-planning-workspace
+  onboard_detector:
+    type: git
+    url: git@github.com:emmanouil-lab/onboard_detector.git
+    version: handoff/view-planning-workspace
+  path_planner/mav_active_3d_planning:
+    type: git
+    url: git@github.com:emmanouil-lab/mav_active_3d_planning.git
+    version: handoff/view-planning-workspace
+  protobuf_catkin:
+    type: git
+    url: git@github.com:emmanouil-lab/protobuf_catkin.git
+    version: handoff/view-planning-workspace
+  rtabmap_runner:
+    type: git
+    url: git@github.com:emmanouil-lab/rtabmap_runner.git
+    version: handoff/view-planning-workspace
+  view_path_planner:
+    type: git
+    url: git@github.com:emmanouil-lab/view_path_planner.git
+    version: handoff/view-planning-workspace
+  voxblox:
+    type: git
+    url: git@github.com:emmanouil-lab/voxblox.git
+    version: handoff/view-planning-workspace
+  yaml_cpp_catkin:
+    type: git
+    url: git@github.com:emmanouil-lab/yaml_cpp_catkin.git
+    version: handoff/view-planning-workspace
